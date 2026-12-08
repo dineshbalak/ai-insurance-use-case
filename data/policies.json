@@ -1,0 +1,8 @@
+[
+  {"policy_id": "POL-100001", "holder_name": "Synthetic Holder A", "holder_age": 34, "start_date": "2025-01-01", "end_date": "2026-12-31", "covers": ["collision", "theft"], "sum_insured": 30000, "claims_last_3y": 0},
+  {"policy_id": "POL-100002", "holder_name": "Synthetic Holder B", "holder_age": 52, "start_date": "2025-01-01", "end_date": "2026-03-31", "covers": ["collision", "theft"], "sum_insured": 30000, "claims_last_3y": 1},
+  {"policy_id": "POL-100003", "holder_name": "Synthetic Holder C", "holder_age": 23, "start_date": "2025-06-01", "end_date": "2026-12-31", "covers": ["third_party"], "sum_insured": 20000, "claims_last_3y": 1},
+  {"policy_id": "POL-100004", "holder_name": "Synthetic Holder D", "holder_age": 41, "start_date": "2025-01-01", "end_date": "2026-12-31", "covers": ["collision", "theft"], "sum_insured": 40000, "claims_last_3y": 3},
+  {"policy_id": "POL-100005", "holder_name": "Synthetic Holder E", "holder_age": 67, "start_date": "2025-01-01", "end_date": "2026-12-31", "covers": ["collision", "theft"], "sum_insured": 60000, "claims_last_3y": 0},
+  {"policy_id": "POL-100006", "holder_name": "Synthetic Holder F", "holder_age": 29, "start_date": "2025-01-01", "end_date": "2026-12-31", "covers": ["collision"], "sum_insured": 25000, "claims_last_3y": 0}
+]

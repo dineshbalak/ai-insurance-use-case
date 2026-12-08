@@ -1,0 +1,25 @@
+[project]
+name = "claims-triage-poc"
+version = "0.1.0"
+description = "Proof of concept: agentic motor-claims FNOL triage with synthetic data"
+requires-python = ">=3.10"
+dependencies = [
+    "langgraph>=1.2",
+    "langchain-core>=1.9",
+    "scikit-learn>=1.9",
+    "numpy>=2.0",
+]
+
+[project.optional-dependencies]
+# Azure services: Foundry chat model, AI Search retrieval, Foundry evaluation SDK.
+azure = [
+    "azure-search-documents>=12.0",
+    "azure-identity>=1.19",
+    "langchain-azure-ai>=1.4",
+    "azure-ai-evaluation>=1.18",
+]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
